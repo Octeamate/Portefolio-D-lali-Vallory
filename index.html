@@ -1,43 +1,53 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de développeuse web en formation — projets, compétences et contact.">
-  <title>Portfolio | Développement web</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="Retour à l'accueil"><span class="brand-mark">.</span> portfolio<span class="brand-muted">/Délali</span></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu">☰</button>
-    <nav id="navigation" class="navigation" aria-label="Navigation principale">
-      <a href="#apropos">À propos</a>
-      <a href="#competences">Compétences</a>
-      <a href="#projets">Projets</a>
-      <a href="#contact" class="nav-contact">Me contacter <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de développeuse web en formation — projets, compétences et contact.">
+    <title>Portfolio | Développement web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="Retour à l'accueil"><span class="brand-mark">.</span> portfolio<span class="brand-muted">/Délali</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu">☰</button>
+      <nav id="navigation" class="navigation" aria-label="Navigation principale">
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact" class="nav-contact">Me contacter <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-  <main>
-    <section class="hero section-wrap" id="accueil">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Disponible pour un stage de 12 semaines</p>
-        <h1>Chaque projet <br>est une <span>occasion</span><br> d'apprendre</h1>
-        <p class="hero-description">Étudiante en 2ᵉ année de Bachelor Chef de projet Développement & Data à La Manu, je construis mes compétences en développement web et en conception numérique.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projets">Découvrir mes projets <span>↓</span></a>
-          <a class="text-link" href="assets/documents/CV.pdf" target="_blank" rel="noopener">Voir mon CV ↗</a>
+    <main>
+      <section class="hero section-wrap" id="accueil">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot"></span> Disponible pour un stage de 12 semaines
+          </p>
+          <h1>Chaque projet <br>est une <span>occasion</span><br> d'apprendre</h1>
+          <p class="hero-description">
+            Étudiante en 2ᵉ année de Bachelor Chef de projet Développement & Data à La Manu, je
+            construis mes compétences en développement web et en conception numérique.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projets">Découvrir mes projets <span>↓</span></a>
+            <a class="text-link" href="assets/documents/CV.pdf" target="_blank" rel="noopener">Voir mon CV ↗</a>
+          </div>
         </div>
-      </div>
-      <div class="hero-aside" aria-label="Présentation">
-        <div class="code-card">
-          <div class="code-top"><span></span><span></span><span></span><small>hello-world.js</small></div>
-          <pre><code><span class="code-purple">const</span> developer = {
+        <div class="hero-aside" aria-label="Présentation">
+          <div class="code-card">
+            <div class="code-top">
+              <span></span>
+              <span></span>
+              <span></span>
+              <small>hello-world.js</small>
+            </div>
+            <pre><code><span class="code-purple">const</span> developer = {
   curiosite: <span class="code-green">true</span>,
   creativity: <span class="code-green">true</span>,
   learning: <span class="code-green">"always"</span>,
@@ -48,94 +58,177 @@
   build();
   improve();
 }</code></pre>
+          </div>
+          <p class="aside-note">Derrière chaque interface,<br>il y a des idées et du code.</p>
         </div>
-        <p class="aside-note">Derrière chaque interface,<br>il y a des idées et du code.</p>
-      </div>
-      <a class="scroll-hint" href="#apropos">Faire défiler <span>↓</span></a>
-    </section>
+        <a class="scroll-hint" href="#apropos">Faire défiler <span>↓</span></a>
+      </section>
 
-    <section class="section-wrap section-block" id="apropos">
-      <div class="section-heading">
-        <p class="eyebrow">01 / À propos</p>
-        <h2>Mon parcours,<br><span>mes projets,</span><br>mon évolution</h2>
-      </div>
-      <div class="about-grid">
-        <p class="lead">Je suis étudiante en Bachelor Chef de projet Développement & Data à La Manu de Chartres. J’aime comprendre comment les choses fonctionnent, imaginer des solutions et les transformer en expériences web utiles.</p>
-        <div class="about-details">
-          <p>Ma dernière expérience de stage m’a permis de développer mes compétences en conception web avec WordPress, la création graphique et la communication numérique.</p>
-          <p>Aujourd’hui, je souhaite approfondir mes compétences techniques, apprendre au contact d’une équipe et contribuer à des projets concrets.</p>
-          <div class="mini-facts">
-            <div><strong>12 semaines</strong><span>Stage recherché cette année</span></div>
-            <div><strong>Chartres</strong><span>La Manu · Bachelor Développement & Data</span></div>
+      <section class="section-wrap section-block" id="apropos">
+        <div class="section-heading">
+          <p class="eyebrow">01 / À propos</p>
+          <h2>Mon parcours,<br><span>mes projets,</span><br>mon évolution</h2>
+        </div>
+        <div class="about-grid">
+          <p class="lead">
+            Je suis étudiante en Bachelor Chef de projet Développement & Data à La Manu de Chartres.
+            J’aime comprendre comment les choses fonctionnent, imaginer des solutions et les
+            transformer en expériences web utiles.
+          </p>
+          <div class="about-details">
+            <p>
+              Ma dernière expérience de stage m’a permis de développer mes compétences en conception
+              web avec WordPress, la création graphique et la communication numérique.
+            </p>
+            <p>
+              Aujourd’hui, je souhaite approfondir mes compétences techniques, apprendre au contact
+              d’une équipe et contribuer à des projets concrets.
+            </p>
+            <div class="mini-facts">
+              <div>
+                <strong>1 an</strong>
+                <span>Alternance recherchée l'année prochaine</span>
+              </div>
+              <div>
+                <strong>Chartres</strong>
+                <span>La Manu · Bachelor Développement & Data</span>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section-wrap section-block" id="competences">
-      <div class="section-heading">
-        <p class="eyebrow">02 / Compétences</p>
-        <h2>Mes outils pour<br><span>construire le web.</span></h2>
-      </div>
-      <div class="skills-grid">
-        <article class="skill-card"><span class="skill-number">01</span><h3>Développement web</h3><p>HTML · CSS · JavaScript</p><small>À compléter selon tes acquis et projets.</small></article>
-        <article class="skill-card"><span class="skill-number">02</span><h3>Outils & CMS</h3><p>WordPress · Git · GitHub</p><small>Ajoute ici les outils réellement utilisés.</small></article>
-        <article class="skill-card"><span class="skill-number">03</span><h3>Conception numérique</h3><p>Maquettage · Design graphique</p><small>Précise tes logiciels : Figma, Canva, etc.</small></article>
-        <article class="skill-card"><span class="skill-number">04</span><h3>Façon de travailler</h3><p>Analyse · Autonomie · Équipe</p><small>Adaptabilité · Responsabilités</small></article>
-      </div>
-    </section>
-
-    <section class="section-wrap section-block" id="projets">
-      <div class="section-heading projects-heading">
-        <div><p class="eyebrow">03 / Sélection</p><h2>Des projets,<br><span>du concret.</span></h2></div>
-        <p class="heading-note">Une sélection de réalisations de formation et personnelles. Chaque projet raconte une démarche, des choix et des apprentissages.</p>
-      </div>
-      <div class="projects-grid">
-        <article class="project-card project-featured">
-          <div class="project-visual visual-one"><span>01</span><div class="mock-window"><i></i><i></i><i></i><b>Le Comptoir du Réemploi</b><small>Site web · WordPress</small></div></div>
-          <div class="project-info"><div class="project-meta"><span>Stage</span><span>WordPress · Webdesign</span></div><h3>Site du Comptoir du Réemploi</h3><p>Conception d’une première version du site internet dans le cadre de mon stage.</p><a class="project-link" href="#contact">Bientôt en détail <span>↗</span></a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-visual visual-two project-visual-image">
-            <span>02</span>
-          <!-- <div class="visual-type">
-            WEB<br>PROJECT
-          </div> -->
-          <img src="./assets/images/space-explorer.png" alt="Image projet" class="img-project">
+      <section class="section-wrap section-block" id="competences">
+        <div class="section-heading">
+          <p class="eyebrow">02 / Compétences</p>
+          <h2>Mes outils pour<br><span>construire le web.</span></h2>
         </div>
-          <div class="project-info"><div class="project-meta"><span>Formation</span><span>À renseigner</span></div><h3>Space Explorer</h3><p>À remplacer : objectif du projet et ce que tu as réalisé.</p><a href="https://space-explorer-gray.vercel.app/">Voir le projet</a><br><a class="project-link" href="mailto:contact@example.com?subject=Projet%20portfolio">Demander une démonstration <span>↗</span></a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-visual visual-three project-visual-image">
-            <span>03</span>
-            <img src="./assets/images/diagnostic-informatique.png" alt="Image projet" class="img-project">
-            <!-- <div class="visual-orbit">✳</div> -->
-          </div>
-          <div class="project-info"><div class="project-meta">
-            <span>Formation</span>
-            <span>À renseigner</span>
-          </div>
-          <h3>Diagnostic Informatique</h3>
-          <p>Présente ici le besoin, ta contribution et le résultat obtenu.</p><a href="https://pr-diagnostic-informatique.vercel.app/">Voir le projet</a><br><a class="project-link" href="mailto:contact@example.com?subject=Projet%20portfolio">Demander une démonstration <span>↗</span></a></div>
-        </article>
-      </div>
-      <!-- <p class="projects-footnote">Les projets 2 à 5 sont des emplacements à personnaliser avec tes réalisations réelles. N’indique que des technologies et résultats que tu peux expliquer en entretien.</p> -->
-    </section>
-
-    <section class="section-wrap section-block contact-section" id="contact">
-      <div class="contact-panel">
-        <p class="eyebrow">04 / Contact</p>
-        <h2>Et si on faisait<br><span>quelque chose ensemble ?</span></h2>
-        <p>Je recherche un stage de 12 semaines en développement web. Je serais ravie d’échanger avec vous autour de vos projets et de mes motivations.</p>
-        <div class="contact-actions">
-          <a class="button button-primary" href="mailto:delali.vallory@yahoo.com">M’écrire un e-mail ↗</a>
-          <a class="button button-outline" href="https://github.com/Octeamate" target="_blank" rel="noopener">Mon GitHub ↗</a>
-          <a class="button button-outline" href="assets/documents/CV.pdf" target="_blank" rel="noopener">Mon CV ↗</a>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-number">01</span>
+            <h3>Développement web</h3>
+            <p>HTML · CSS · JavaScript · PHP · SQL</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">02</span>
+            <h3>Outils & CMS</h3>
+            <p>WordPress · Git · GitHub · VS Code · WooCommerce · SaaS</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">03</span>
+            <h3>Conception numérique</h3>
+            <p>Maquettage · Design graphique · UX/UI · Figma · Canva · suite Adobe</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">04</span>
+            <h3>Façon de travailler</h3>
+            <p>Analyse · Autonomie · Équipe</p>
+            <small>Adaptabilité · Responsabilités</small>
+          </article>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="site-footer"><a class="brand" href="#accueil"><span class="brand-mark">.</span> portfolio<span class="brand-muted">/dev</span></a><p>Conçu et développé avec curiosité. <span>© <span id="year"></span></span></p><a href="#accueil">Retour en haut ↑</a></footer>
-</body>
+      <section class="section-wrap section-block" id="projets">
+        <div class="section-heading projects-heading">
+          <div>
+            <p class="eyebrow">03 / Sélection</p>
+            <h2>Des projets,<br><span>du concret.</span></h2>
+          </div>
+          <p class="heading-note">
+            Une sélection de réalisations de formation et personnelles. Chaque projet raconte une
+            démarche, des choix et des apprentissages.
+          </p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured">
+            <div class="project-visual visual-one project-visual-image">
+              <span>01</span>
+              <!-- <div class="mock-window">
+                <i></i>
+                <i></i>
+                <i></i>
+                <b>Le Comptoir du Réemploi</b>
+                <small>Site web · WordPress</small>
+              </div> -->
+              <img src="./assets/images/comptoir-re.png" alt="Image projet" class="img-project">
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span>Stage</span>
+                <span>WordPress · Webdesign</span>
+              </div>
+              <h3>Site du Comptoir du Réemploi</h3>
+              <p>Conception d’une première version du site internet dans le cadre de mon stage.</p>
+              <a class="project-link" href="https://www.comptoirdureemploi-belhomert.fr/">Voir le projet <span>↗</span></a>
+              <br>
+              <!-- <a class="project-link" href="#contact">Bientôt en détail <span>↗</span></a> -->
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-two project-visual-image">
+              <span>02</span>
+              <!-- <div class="visual-type">
+                WEB<br>PROJECT
+              </div> -->
+              <img src="./assets/images/space-explorer.png" alt="Image projet" class="img-project">
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span>Formation</span>
+                <span>HTML · CSS · JavaScript</span>
+              </div>
+              <h3>Space Explorer</h3>
+              <p>Un mini-site qui affiche chaque jour une photographie astronomique de la NASA, avec son titre, sa description et sa date.</p>
+              <a class="project-link "href="https://space-explorer-gray.vercel.app/">Voir le projet <span>↗</span></a>
+              <br>
+              <!-- <a class="project-link" href="mailto:contact@example.com?subject=Projet%20portfolio">Demander une démonstration <span>↗</span></a> -->
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-three project-visual-image">
+              <span>03</span>
+              <img src="./assets/images/diagnostic-informatique.png" alt="Image projet" class="img-project">
+              <!-- <div class="visual-orbit">✳</div> -->
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span>Formation</span>
+                <span>HTML · CSS · JavaScript</span>
+              </div>
+              <h3>Diagnostic Informatique</h3>
+              <p>Un outil de diagnostic informatique pour identifier et résoudre les problèmes techniques sur les systèmes informatiques.</p>
+              <a class="project-link"href="https://pr-diagnostic-informatique.vercel.app/">Voir le projet <span>↗</span></a>
+              <br>
+              <!-- <a class="project-link" href="mailto:contact@example.com?subject=Projet%20portfolio">Demander une démonstration <span>↗</span></a> -->
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="section-wrap section-block contact-section" id="contact">
+        <div class="contact-panel">
+          <p class="eyebrow">04 / Contact</p>
+          <h2>Et si on faisait<br><span>quelque chose ensemble ?</span></h2>
+          <p>
+            Je recherche un stage de 12 semaines en développement web. Je serais ravie d’échanger
+            avec vous autour de vos projets et de mes motivations.
+          </p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:delali.vallory@yahoo.com">M’écrire un e-mail ↗</a>
+            <a class="button button-outline" href="https://github.com/Octeamate" target="_blank" rel="noopener">Mon GitHub ↗</a>
+            <a class="button button-outline" href="assets/documents/CV.pdf" target="_blank" rel="noopener">Mon CV ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#accueil"><span class="brand-mark">.</span> portfolio<span class="brand-muted">/Délali</span></a>
+      <p>Conçu et développé avec curiosité. <span>© <span id="year"></span></span></p>
+      <a href="#accueil">Retour en haut ↑</a>
+    </footer>
+  </body>
 </html>
